@@ -1,0 +1,13 @@
+# Tools
+
+A list of tools (recommended by people from the [Discord](https://rawkode.chat/))
+
+## API related
+* [hurl](https://github.com/Orange-OpenSource/hurl) - run and test HTTP requests with plain text.
+
+## Configuration management
+* [comtrya](https://github.com/comtrya/comtrya) - configuration manangement for localhost / dotfiles
+
+## System tools
+* [fd](https://github.com/sharkdp/fd) - find alternative
+* [rg](https://github.com/BurntSushi/ripgrep) - grep alternative
