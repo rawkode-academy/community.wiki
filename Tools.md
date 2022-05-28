@@ -1,5 +1,3 @@
-# Tools
-
 A list of tools (recommended by people from the [Discord](https://rawkode.chat/))
 
 ## API related
