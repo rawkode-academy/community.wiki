@@ -10,3 +10,6 @@ A list of tools (recommended by people from the [Discord](https://rawkode.chat/)
 ## System tools
 * [fd](https://github.com/sharkdp/fd) - find alternative
 * [rg](https://github.com/BurntSushi/ripgrep) - grep alternative
+* [fw](https://github.com/brocode/fw) - workspace productivity booster
+* [fblog](https://github.com/brocode/fblog) - Small command-line JSON Log viewer
+
