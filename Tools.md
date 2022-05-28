@@ -12,6 +12,7 @@ A list of tools (recommended by people from the [Discord](https://rawkode.chat/)
 * [fblog](https://github.com/brocode/fblog) - Small command-line JSON Log viewer
 * [fd](https://github.com/sharkdp/fd) - find alternative
 * [fw](https://github.com/brocode/fw) - workspace productivity booster
+* [fzf](https://github.com/junegunn/fzf) - A command-line fuzzy finder
 * [kitty](https://sw.kovidgoyal.net/kitty/) - The fast, feature-rich, GPU based terminal emulator
 * [rg](https://github.com/BurntSushi/ripgrep) - grep alternative
 * [s-tui](https://github.com/amanusk/s-tui) - Terminal-based CPU stress and monitoring utility
