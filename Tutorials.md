@@ -1,5 +1,8 @@
 Interesting tutorials for all sorts of things
 
+## Rust
+* [How to encrypt a file in Rust (Using streaming AEAD encryption)](https://kerkour.com/rust-file-encryption)
+
 ## Typescript
 * [Authoring TypeScript Libraries](https://derekworthen.com/posts/authoring-typescript-libraries/)
 
